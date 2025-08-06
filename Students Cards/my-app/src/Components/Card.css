@@ -1,0 +1,51 @@
+.Card {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    /* border: solid 1px  rgb(225, 221, 221); */
+}
+.Card img { 
+    position: absolute;
+    margin-top: -5rem;
+    margin-left: -14rem;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 10;
+}
+.job {
+  color: rgb(106, 73, 124);
+  text-align: center;
+  margin-top: -19px;
+}
+.icon {
+    color: blueviolet;
+}
+.text {
+    font-weight: 100;
+}
+button {
+    background: #fff;
+    font-size: large;
+    font-weight: bolder;
+    cursor: pointer;
+    border: none;
+}
+.leftButton{
+    margin-right: 15px;
+}
+.rightButton .leftButton {
+    width: 30px;
+    height: 30px;
+}
+.lastButton {
+    cursor: pointer;
+    width: 150px;
+    height: 30px;
+    background-color: rgb(168, 105, 228);
+    text-align: center;
+    color: #fff;
+}

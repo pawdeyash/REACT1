@@ -1,0 +1,16 @@
+
+.App {
+  width: 85vw;
+  height: 100%;
+  border: solid rgb(178, 173, 173) 1px;
+  padding: 2%;
+  margin: 2%;
+  border-radius: 5px;
+}
+
+.lastBtn {
+  cursor: pointer;
+}
+.lastBtn:hover{
+  background-color: rgb(137, 218, 230);
+}
